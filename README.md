@@ -50,6 +50,13 @@ Originally developed in 2024 under the name *Flag Browser*, Diversion has evolve
 
 Whether you're experimenting with individual flags or managing complete configurations, Diversion provides the tools to organize your setup in one place.
 
+> [!IMPORTANT]
+> ## Roblox Policy Notice
+>
+> Diversion is an independent, third-party application and is not affiliated with or endorsed by Roblox Corporation.
+>
+> Users should review Roblox's policies before using Diversion. Certain FastFlag modifications and methods of interacting with the Roblox client may be restricted or prohibited. No account safety or immunity from moderation is guaranteed.
+
 ## ✦ Features
 
 | Feature | Description |
